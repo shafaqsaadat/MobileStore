@@ -1,0 +1,242 @@
+@font-face {
+  font-family: vazir;
+  src: url(../font/Vazir-Medium.ttf);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  direction: rtl;
+}
+html {
+  box-sizing: border-box;
+}
+body {
+  font-family: vazir;
+  margin: 0 auto;
+}
+
+nav {
+  background-color: #7b2cbf;
+}
+
+.logo__item img {
+  padding-top: 15px;
+  padding-left: 5rem;
+}
+
+ul li {
+  border-bottom: 2px solid white;
+  margin-left: 2rem;
+  padding: 0 1rem;
+}
+ul li a {
+  font-size: 17px;
+}
+.navbar__buttoms {
+  padding-top: 8px;
+}
+
+.navbar__icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+  background-color: white;
+  width: 40px;
+  height: 40px;
+  padding: 5px;
+  border-radius: 15px;
+  margin-right: 10px;
+}
+.shopping__count {
+  color: white;
+  background-color: #50257c;
+  padding: 8px;
+  border-radius: 10px;
+  font-size: 10px;
+  right: -6px;
+  top: -14px;
+}
+.container-fluid {
+  background-color: #9d4edd;
+}
+.title__banner {
+  margin-top: 2rem;
+}
+.title__banner h1 {
+  padding: 0 2rem 0 15rem;
+  font-size: 57px;
+  line-height: 6rem;
+  text-align: justify;
+}
+.custom__btn .banner__btn {
+  background-color: #7b2cbf;
+  border-radius: 10px;
+  font-size: 20px;
+  margin-right: 1rem;
+  padding: 10px 20px;
+  text-decoration: none;
+  color: #ffff;
+}
+.custom__btn a img {
+  left: -12px;
+  top: 2px;
+}
+.section__products {
+  background-color: #3c096c;
+}
+.product__row {
+  justify-content: space-between;
+  margin: auto 6rem;
+}
+
+.template__product {
+  background-color: white;
+  border-radius: 30px;
+  width: 220px;
+  height: 300px;
+}
+.product img {
+  border-radius: 10px;
+}
+.product p {
+  text-align: right;
+  text-decoration: underline;
+  font-size: 10px;
+  font-weight: bold;
+  padding-top: 10px;
+  color: #5a189a;
+}
+.icons-ranking {
+  text-align: right;
+}
+.icons-ranking i {
+  font-size: 13px;
+  color: #5a189a;
+}
+
+.product__price {
+  color: #5a189a;
+  margin-right: 5rem;
+}
+.product__price h4 {
+  padding-top: 5px;
+  padding-right: 2px;
+  font-size: 10px;
+  font-weight: bold;
+}
+.product__price h1 {
+  font-size: 20px;
+}
+.product__button {
+  background-color: white;
+  width: 10rem;
+  height: 3rem;
+  border-radius: 10px;
+  padding-top: 0.7rem;
+  text-align: center;
+}
+.product__button a {
+  text-decoration: none;
+  color: #3c096c;
+}
+
+.cover {
+  background-color: #9d4edd;
+}
+.col-cover {
+  background-color: white;
+  margin: 20px;
+  border-radius: 50px;
+  max-width: 19rem;
+}
+.cover__box {
+  background: #5a189a;
+  border: 1px solid #000000;
+  box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+  border-radius: 30px;
+  right: -15px;
+}
+.cover__img {
+  background-size: cover;
+}
+.col-cover a {
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 29px;
+  padding: 20px 60px;
+  font-size: 20px;
+  color: #3c096c;
+}
+.cover__pic {
+  width: 200px;
+  height: 200px;
+  background: linear-gradient(
+    180deg,
+    rgba(60, 9, 108, 0) 0%,
+    rgba(60, 9, 108, 0.7) 100%
+  );
+  border-radius: 50%;
+}
+.cover__bottomline {
+  padding-top: 15px;
+  font-size: 15px;
+}
+.Rectangle {
+  height: 8px;
+  width: 100px;
+  background: rgba(60, 9, 108, 0.5);
+  left: 25%;
+  right: 34%;
+  top: 80.8%;
+  bottom: 0.84%;
+}
+.polygun {
+  background-color: #5a189a;
+}
+.top-footer {
+  clip-path: polygon(45% 100%, 0 0, 100% 0);
+  height: 3rem;
+  background-color: #9d4edd;
+}
+
+.footer {
+  background-color: #5a189a;
+}
+.footer__header {
+  padding: 10px;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 27px;
+}
+.footer__description {
+  text-align: justify;
+  font-size: 13px;
+}
+.footer_cloumn {
+  width: 80px;
+  height: 120px;
+  border: 2px dashed #3c096c;
+  border-radius: 15px;
+}
+.footer-email {
+  border: none;
+  color: #5a189a;
+  width: 248px;
+  height: 28px;
+  border-radius: 12px;
+  padding: 15px;
+  font-size: 10px;
+}
+.footer_arrow {
+  margin-right: 10px;
+  background-color: white;
+  width: 25px;
+  height: 25px;
+  border-radius: 10px;
+}
+.footer_btn {
+  background-size: cover;
+  padding-top: 2px;
+}
